@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en" data-base="">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Elizabeth Godec · Portfolio</title>
+<meta name="description" content="Elizabeth (Liz) Godec — New Media Interactive Development student at RIT. Front-end development, visual design and storytelling.">
+<meta property="og:title" content="Elizabeth Godec · Portfolio">
+<meta property="og:description" content="New Media Interactive Development @ RIT — design, front-end development and storytelling.">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<style>
+/* Layout 2 — a full desktop with icons, a dock, and draggable windows */
+body{overflow:hidden;height:100svh}
+.desk{position:fixed;inset:32px 0 0 0}
+.wall{position:absolute;inset:0;display:grid;place-content:center;padding:0 16px 110px;pointer-events:none}
+.wall .pills{pointer-events:auto}
+.hint{text-align:center;color:var(--ink-soft);font-size:14px;margin-top:14px}
+.icons{position:absolute;top:18px;right:18px;display:grid;grid-template-columns:repeat(2,92px);gap:10px 6px;z-index:5}
+.desk-icon{text-decoration:none;display:grid;justify-items:center;gap:6px;padding:8px 4px;border:0;background:none;border-radius:10px;color:var(--ink);font:500 13px var(--sans);cursor:pointer;text-align:center}
+.desk-icon .tile{width:58px;height:58px}
+.desk-icon span{padding:1px 6px;border-radius:5px;line-height:1.3}
+.desk-icon:hover span,.desk-icon:focus-visible span{background:var(--accent);color:#fff}
+.desk-icon:hover .tile{transform:translateY(-3px)}
+.tile{border-radius:14px;display:grid;place-items:center;box-shadow:0 6px 14px -6px rgba(15,33,80,.5);transition:transform .2s}
+.tile svg{width:56%;height:56%}
+.dock{position:absolute;left:50%;bottom:12px;translate:-50% 0;display:flex;align-items:flex-end;gap:10px;padding:9px 12px;border-radius:22px;z-index:900;
+  background:var(--menubar);backdrop-filter:blur(22px) saturate(1.6);-webkit-backdrop-filter:blur(22px) saturate(1.6);border:1px solid var(--line);box-shadow:var(--shadow);height:74px}
+.dock-item{position:relative;border:0;background:none;padding:0;cursor:pointer;width:52px;height:52px;transform-origin:bottom center;transition:transform .12s}
+.dock-item .tile{width:52px;height:52px}
+.dock-item::after{content:"";position:absolute;bottom:-7px;left:50%;width:4px;height:4px;margin-left:-2px;border-radius:50%;background:var(--ink);opacity:0}
+.dock-item.open::after{opacity:1}
+.dock-item .tip{position:absolute;bottom:calc(100% + 14px);left:50%;transform:translateX(-50%);background:var(--win-solid);color:var(--ink);font-size:12px;padding:4px 8px;border-radius:6px;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .15s;border:1px solid var(--line)}
+.dock-item:hover .tip,.dock-item:focus-visible .tip{opacity:1}
+.dock-item.bounce{animation:bounce .5s 2}
+@keyframes bounce{50%{translate:0 -16px}}
+.dsep{width:1px;align-self:stretch;background:var(--line);margin:4px 2px}
+.app{position:absolute;display:flex;flex-direction:column;max-width:calc(100vw - 24px);max-height:calc(100% - 110px);animation:popin .45s cubic-bezier(.2,1.2,.3,1) both}
+.app .win-body{overflow:auto;flex:1;overscroll-behavior:contain}
+.app.max{left:8px!important;top:8px!important;width:calc(100% - 16px)!important;height:calc(100% - 104px)!important;max-height:none}
+.app.closing{animation:closeOut .25s ease-in forwards}
+.app.mini{transition:transform .4s cubic-bezier(.5,0,.75,0),opacity .4s;opacity:0;pointer-events:none}
+@keyframes closeOut{to{opacity:0;transform:scale(.9)}}
+.app .win-bar{flex:none}
+.app .win-bar .ttl{flex:1;text-align:center;margin-right:50px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.welcome h3{font-family:var(--display);font-weight:400;font-size:30px;margin-bottom:8px}
+.welcome .pills{justify-content:flex-start;margin-top:14px}
+.welcome .pill{min-height:40px;padding:6px 16px;font-size:15px}
+@media(max-width:700px){
+  body{overflow:auto;height:auto}
+  .desk{position:relative;inset:auto;padding-top:32px;min-height:100svh}
+  .wall{position:relative;padding:60px 16px 24px}
+  .icons{position:relative;top:auto;right:auto;grid-template-columns:repeat(4,1fr);padding:0 12px 40px}
+  .dock{display:none}
+  .app{position:fixed;left:8px!important;top:40px!important;width:calc(100vw - 16px)!important;height:calc(100svh - 48px)!important;max-height:none}
+}
+</style>
+</head>
+<body>
+<div class="sky" aria-hidden="true"><div class="cloud"></div><div class="cloud"></div><div class="cloud"></div><div class="cloud"></div></div>
+
+<header class="menubar">
+  <span data-icon="logo" style="color:var(--accent);display:flex"></span>
+  <span class="hello">Hi! I'm Liz :)</span>
+  <nav aria-label="Open windows" id="menuNav"></nav>
+  <div class="right"><span class="stat" data-icon="wifi" style="display:flex"></span><span class="stat" data-icon="batt" style="display:flex"></span><span id="clock"></span></div>
+</header>
+
+<main class="desk" id="desk">
+  <div class="wall">
+    <h1 class="name"><span>Elizabeth</span><span class="sel">Godec<i></i><i></i><i></i><i></i></span></h1>
+    <p class="tagline" data-type="tagline"></p>
+    <p class="hint">Open a file from the desktop or the dock — windows can be dragged around.</p>
+  </div>
+  <div class="icons" id="icons"></div>
+  <nav class="dock" id="dock" aria-label="Dock"></nav>
+</main>
+
+<script src="assets/content.js"></script>
+<script src="assets/site.js"></script>
+<script>
+{
+const S = window.SITE, R = window.RENDER, base = "assets/";
+const G = (c1, c2, path) => `<div class="tile" style="background:linear-gradient(160deg,${c1},${c2})"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${path}</svg></div>`;
+const APPS = [
+  {id:"about", label:"About me", file:"aboutMe.txt", w:620, h:560, tile:G("#8fb3ff","#3f6ae6",'<circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4.5-6 8-6s7 2 8 6"/>'),
+   body:() => `<div class="about-grid" style="grid-template-columns:minmax(0,1fr) 170px"><div>${R.about()}</div><div class="photos" style="grid-template-columns:1fr"><img src="${base+S.images.headshot}" alt="Elizabeth Godec" style="border-radius:10px;aspect-ratio:5/6;object-fit:cover"></div></div>`},
+  {id:"portfolio", label:"Portfolio", file:"portfolio", w:820, h:600, tile:G("#ffd27a","#f0a43a",'<rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 9"/>'), body:() => R.projects()},
+  {id:"experience", label:"Experience", file:"experience.app", w:640, h:560, tile:G("#7ee0ff","#2a8fd6",'<rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 13h18"/>'), body:() => R.experience()},
+  {id:"skills", label:"Skills", file:"skills", w:760, h:560, tile:G("#b9a8ff","#6a5ae6",'<path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.5-2.5z"/>'), body:() => R.marquee() + R.skills()},
+  {id:"facts", label:"Fun facts", file:"getToKnowMe.txt", w:720, h:540, tile:G("#ffb3d0","#e65a9a",'<path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.5-7 10-7 10z"/>'), body:() => R.facts() + `<div class="win" style="margin-top:22px">${R.nowplaying()}</div>`},
+  {id:"jazzy", label:"jazzy.jpg", file:"jazzy.jpg", w:380, h:430, photo:true, tile:G("#f3c98b","#d98a3a",'<circle cx="7" cy="9" r="1.8"/><circle cx="12" cy="6.5" r="1.8"/><circle cx="17" cy="9" r="1.8"/><path d="M8 17c0-3 2-5 4-5s4 2 4 5a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2z"/>'),
+   body:() => `<img src="${base+S.images.jazzy}" alt="My cat Jazzy" style="width:100%;height:100%;object-fit:cover">`},
+  {id:"contact", label:"Contact", file:"New Message", w:640, h:480, tile:G("#9fe0b8","#2fa86a",'<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/>'), body:() => R.contact()}
+];
+const RESUME = {label:"resume.pdf", tile:G("#ffffff","#d6e2f7",'<path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z" stroke="#3f6ae6"/><path d="M14 3v6h6M8 13h8M8 17h5" stroke="#3f6ae6"/>')};
+const desk = document.getElementById("desk"), icons = document.getElementById("icons"), dock = document.getElementById("dock"), nav = document.getElementById("menuNav");
+const open = {}; let n = 0;
+
+icons.innerHTML = APPS.map(a => `<button class="desk-icon" data-open="${a.id}">${a.tile}<span>${a.label}</span></button>`).join("")
+  + `<a class="desk-icon" href="${base+S.resume}" target="_blank" rel="noopener">${RESUME.tile}<span>${RESUME.label}</span></a>`;
+dock.innerHTML = APPS.map(a => `<button class="dock-item" data-open="${a.id}" aria-label="Open ${a.label}">${a.tile}<span class="tip">${a.label}</span></button>`).join("")
+  + `<span class="dsep"></span><a class="dock-item" href="${base+S.resume}" target="_blank" rel="noopener" aria-label="Resume PDF">${RESUME.tile}<span class="tip">Resume</span></a>`;
+nav.innerHTML = APPS.filter(a => !a.photo).map(a => `<a href="#${a.id}" data-open="${a.id}">${a.label}</a>`).join("");
+
+function launch(id){
+  const a = APPS.find(x => x.id === id); if (!a) return;
+  const di = dock.querySelector(`[data-open="${id}"]`);
+  if (open[id]) { open[id].classList.remove("mini"); open[id].style.transform = ""; bringFront(open[id]); return; }
+  if (di) { di.classList.remove("bounce"); void di.offsetWidth; di.classList.add("bounce"); }
+  const w = document.createElement("section");
+  w.className = "win app" + (a.photo ? " photo" : ""); w.setAttribute("aria-label", a.label);
+  const dw = desk.clientWidth, dh = desk.clientHeight, W = Math.min(a.w, dw - 24), H = Math.min(a.h, dh - 110);
+  const off = (n++ % 6) * 28;
+  w.style.width = W + "px"; w.style.height = H + "px";
+  w.style.left = Math.max(12, Math.min(dw - W - 12, (dw - W) / 2 - 120 + off)) + "px";
+  w.style.top = Math.max(10, Math.min(dh - H - 100, 30 + off)) + "px";
+  w.innerHTML = `<div class="win-bar"><div class="lights"><button aria-label="Close" data-act="close"></button><button aria-label="Minimize" data-act="min"></button><button aria-label="Zoom" data-act="max"></button></div><span class="ttl">${a.file}</span></div><div class="win-body">${a.body()}</div>`;
+  desk.append(w); open[id] = w; bringFront(w); makeDraggable(w, desk); observeReveal(w);
+  w.querySelectorAll(".reveal").forEach(el => el.classList.add("in"));
+  if (di) di.classList.add("open");
+  w.addEventListener("click", e => {
+    const act = e.target.closest("[data-act]")?.dataset.act; if (!act) return;
+    if (act === "close") { w.classList.add("closing"); setTimeout(() => w.remove(), 250); delete open[id]; di?.classList.remove("open"); }
+    if (act === "max") w.classList.toggle("max");
+    if (act === "min") {
+      if (!di || getComputedStyle(dock).display === "none") { w.querySelector('[data-act="close"]').click(); return; }
+      const r = w.getBoundingClientRect(), t = di.getBoundingClientRect();
+      w.style.transform = `translate(${t.left + t.width/2 - (r.left + r.width/2)}px,${t.top - (r.top + r.height/2)}px) scale(.08)`;
+      w.classList.add("mini");
+    }
+  });
+  w.querySelector(".win-bar").addEventListener("dblclick", () => w.classList.toggle("max"));
+}
+document.addEventListener("click", e => { const t = e.target.closest("[data-open]"); if (t) { e.preventDefault(); launch(t.dataset.open); } });
+
+/* dock magnification */
+if (matchMedia("(pointer:fine)").matches) {
+  dock.addEventListener("pointermove", e => dock.querySelectorAll(".dock-item").forEach(it => {
+    const r = it.getBoundingClientRect(), d = Math.abs(e.clientX - (r.left + r.width / 2));
+    it.style.transform = `scale(${1 + .55 * Math.max(0, 1 - d / 130)})`;
+  }));
+  dock.addEventListener("pointerleave", () => dock.querySelectorAll(".dock-item").forEach(it => it.style.transform = ""));
+}
+
+/* opening welcome window */
+APPS.unshift({id:"welcome", label:"Welcome", file:"welcome.txt", w:420, h:330, tile:"",
+  body:() => `<div class="welcome"><h3>${S.greeting}</h3><p>${S.about[0]}</p><div class="pills"><button class="pill primary" data-open="portfolio">Portfolio</button><button class="pill" data-open="about">About me</button><button class="pill" data-open="contact">Contact</button></div></div>`});
+const startId = location.hash.slice(1);
+setTimeout(() => {
+  if (APPS.some(a => a.id === startId)) launch(startId);
+  else if (innerWidth > 700) { launch("welcome"); const w = open.welcome; w.style.left = "40px"; w.style.top = "40px"; }
+}, 900);
+}
+</script>
+</body>
+</html>
