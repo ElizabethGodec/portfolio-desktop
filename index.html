@@ -134,6 +134,12 @@ function launch(id){
   });
   w.querySelector(".win-bar").addEventListener("dblclick", () => w.classList.toggle("max"));
 }
+/* each project opens in its own detail window */
+window.openProject = i => {
+  const id = "proj-" + i, p = S.projects[i];
+  if (!APPS.some(a => a.id === id)) APPS.push({id, label:p.title, file:p.file + " — Info", w:980, h:680, body:() => R.projectDetail(i)});
+  launch(id);
+};
 document.addEventListener("click", e => { const t = e.target.closest("[data-open]"); if (t) { e.preventDefault(); launch(t.dataset.open); } });
 
 /* dock magnification */
