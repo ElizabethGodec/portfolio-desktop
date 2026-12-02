@@ -132,6 +132,17 @@ window.SITE = {
       overview: ["A few sentences about the project."],
       role: "", process: "", outcome: ""
     },
+    {
+      title: "test", type: ["media"],
+      file: "researchBuildingCoin.png", dates: "Oct 2026",
+      image: "img/coinFront.png",
+      gallery: ["img/coinBack.png"],
+      tags: ["Animation", "After Effects"],
+      summary: "One sentence about what the animation is.",
+      points: ["Something you did", "Something else you did"], link: "",
+      overview: ["A few sentences about the project."],
+      role: "", process: "", outcome: ""
+    },
   ],
 
   facts: [
