@@ -146,12 +146,12 @@ window.SITE = {
   ],
 
   facts: [
-    { title: "Roots", text: "I'm from Guatemala and grew up in Washington, D.C." },
-    { title: "Jazzy", text: "I have a cat named Jazzy — the real boss of the house." },
-    { title: "Encore A Cappella", text: "I'm President of Encore, one of RIT's eight a cappella groups." },
-    { title: "Stage", text: "I love musical theater." },
-    { title: "Gaming", text: "Minecraft is my go-to game." },
-    { title: "On repeat", text: "Latin pop, Latin rap, K-pop, pop and pop-rock. Stray Kids is my favorite group; Bad Bunny is a top artist." }
+    { title: "Roots", text: "Born in Guatemala but grew up in Washington, D.C." },
+    { title: "Jazzy", text: "I have a cat named Jazzy, have had her since I was 7 years old!" },
+    { title: "Encore A Cappella", text: "I'm the current President of Encore, one of RIT's eight a cappella groups. @encoreacappella on Insta and @ritencoreacappella on YouTube!" },
+    { title: "Stage", text: "I love musical theater. Some of my fav musicals include: Hamilton, SIX, Hadestown, Dear Evan Hansen, Wicked, Heathers, and The Lion King." },
+    { title: "Gaming", text: "Minecraft is my go-to game. I also love Animal Crossing NH, Hello Kitty Island Adventure, Mario Kart, Mario Party Superstars, It Takes Two, and more!" },
+    { title: "On repeat", text: "Latin pop, Latin rap, K-pop, Pop. Reggaeton, and apparently Yacht Rock?! Stray Kids is my favorite group, Bad Bunny is a top artist." }
   ],
 
   nowPlaying: { track: "Stray Kids", sub: "On repeat this week" },
@@ -159,6 +159,8 @@ window.SITE = {
   /* Music player pop-up (desktop version). Add or reorder artists; the first one shows on load. */
   playlist: [
     { artist: "Stray Kids", note: "On repeat this week", genre: "K-pop" },
-    { artist: "Bad Bunny", note: "One of my top artists", genre: "Latin" }
+    { artist: "Bad Bunny", note: "One of my top artists", genre: "Latin" },
+    { artist: "Billie Eilish", note: "My #5 artist", genre: "Alternative Pop" },
+    { artist: "Tate McRae", note: "Saw her before her rise to fame", genre: "Pop" }
   ]
 };
