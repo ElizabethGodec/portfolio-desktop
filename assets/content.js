@@ -154,5 +154,11 @@ window.SITE = {
     { title: "On repeat", text: "Latin pop, Latin rap, K-pop, pop and pop-rock. Stray Kids is my favorite group; Bad Bunny is a top artist." }
   ],
 
-  nowPlaying: { track: "Stray Kids", sub: "On repeat this week" }
+  nowPlaying: { track: "Stray Kids", sub: "On repeat this week" },
+
+  /* Music player pop-up (desktop version). Add or reorder artists; the first one shows on load. */
+  playlist: [
+    { artist: "Stray Kids", note: "On repeat this week", genre: "K-pop" },
+    { artist: "Bad Bunny", note: "One of my top artists", genre: "Latin" }
+  ]
 };
