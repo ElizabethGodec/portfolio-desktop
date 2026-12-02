@@ -18,8 +18,8 @@ window.SITE = {
   resume: "resume.pdf",  // file in the assets folder
 
   images: {
-    headshot: "img/headshot.svg",
-    jazzy: "img/jazzy.svg",
+    headshot: "img/headshot.jpg",
+    jazzy: "img/jazzy.jpeg",
     team: "img/team.svg"
   },
 
@@ -42,14 +42,22 @@ window.SITE = {
   ],
 
   experience: [
-    { role: "Summer Intern", org: "The Upskilling Labs", place: "Washington, D.C.", dates: "June 2026 – Present",
-      points: ["Created media and promotions for AI workshops", "Helped with outreach to past and potential mentors and presenters", "Brainstormed and planned new events such as workshops and hackathons"] },
-    { role: "Event Support & Marketing Assistant (Co-op)", org: "Government and Community Relations, RIT", place: "Rochester, NY", dates: "Aug 2025 – Dec 2025",
-      points: ["Managed website content and designed promotional materials, social posts, emails and event signage", "Maintained event databases, tracking systems and reporting", "Took part in marketing, program and logistics planning committees"] },
-    { role: "Social Media Manager", org: "Little Friends for Peace", place: "Washington, D.C.", dates: "May 2025 – Aug 2025",
-      points: ["Managed all social media platforms", "Created and edited flyers, emails and social content"] },
-    { role: "Video Director", org: "St. Mark's Episcopal Church", place: "Washington, D.C.", dates: "Sept 2020 – June 2023",
-      points: ["Led and automated livestreams for services during the pandemic", "Programmed one-touch controls for streaming, transitions and static screens", "Developed and edited scripts aligned with liturgical content"] }
+    {
+      role: "Summer Intern", org: "The Upskilling Labs", place: "Washington, D.C.", dates: "June 2026 – Present",
+      points: ["Created media and promotions for AI workshops", "Helped with outreach to past and potential mentors and presenters", "Brainstormed and planned new events such as workshops and hackathons"]
+    },
+    {
+      role: "Event Support & Marketing Assistant (Co-op)", org: "Government and Community Relations, RIT", place: "Rochester, NY", dates: "Aug 2025 – Dec 2025",
+      points: ["Managed website content and designed promotional materials, social posts, emails and event signage", "Maintained event databases, tracking systems and reporting", "Took part in marketing, program and logistics planning committees"]
+    },
+    {
+      role: "Social Media Manager", org: "Little Friends for Peace", place: "Washington, D.C.", dates: "May 2025 – Aug 2025",
+      points: ["Managed all social media platforms", "Created and edited flyers, emails and social content"]
+    },
+    {
+      role: "Video Director", org: "St. Mark's Episcopal Church", place: "Washington, D.C.", dates: "Sept 2020 – June 2023",
+      points: ["Led and automated livestreams for services during the pandemic", "Programmed one-touch controls for streaming, transitions and static screens", "Developed and edited scripts aligned with liturgical content"]
+    }
   ],
 
   education: {
@@ -69,7 +77,8 @@ window.SITE = {
        outcome   — what came out of it (grade, feedback, what you learned)
        gallery   — extra images, e.g. ["img/poster-sketch.jpg", "img/poster-detail.jpg"] */
   projects: [
-    { title: "Custom Typeface Poster", type: ["media"], file: "jurassicPoster.png", dates: "Mar – Apr 2023", image: "img/poster.svg",
+    {
+      title: "Custom Typeface Poster", type: ["media"], file: "jurassicPoster.png", dates: "Mar – Apr 2023", image: "img/jurassicPoster.png",
       tags: ["Typography", "Custom typeface", "Two-color design", "Poster design"],
       summary: "A Jurassic Park poster built around a custom typeface designed with classmates, using only yellow and blue.",
       points: ["Balanced a bold custom typeface with readability", "Kept a strict two-color visual identity"], link: "",
@@ -77,8 +86,10 @@ window.SITE = {
         "For this project I designed a poster for \"Jurassic Park\" using a limited two-color palette of yellow and blue.",
         "The poster is built around a custom typeface that our class created together. My focus was balancing aesthetics and readability while keeping the integrity of the custom typeface and the poster's visual identity."
       ],
-      role: "", process: "", outcome: "", gallery: [] },
-    { title: "Megan Rapinoe Website", type: ["programming"], file: "rapinoeSite.html", dates: "Sept – Nov 2023", image: "img/rapinoe.svg",
+      role: "", process: "", outcome: "", gallery: []
+    },
+    {
+      title: "Megan Rapinoe Website", type: ["programming"], file: "rapinoeSite.html", dates: "Sept – Nov 2023", image: "img/rapinoe.svg",
       tags: ["HTML5", "CSS3", "Responsive", "Accessibility"],
       summary: "A responsive multi-page tribute site with HTML-rendered infographics and optimized media.",
       points: ["Responsive layouts across devices", "Descriptive alt text and accessible infographics", "Contrast, alignment and type hierarchy throughout"], link: "",
@@ -86,7 +97,41 @@ window.SITE = {
         "I built a responsive, multi-page website about Megan Rapinoe using HTML5 and CSS3.",
         "I designed and optimized the site's visuals and media, rendered infographics directly in HTML, and made the site accessible with descriptive alt text. Throughout, I applied core design principles like contrast, alignment and typography to create a cohesive experience across devices."
       ],
-      role: "", process: "", outcome: "", gallery: [] }
+      role: "", process: "", outcome: "", gallery: []
+    },
+    {
+      title: "Journey of the Monarch Butterflies", type: ["media"], file: "monarchPoster.png", dates: "Mar – Apr 2023", image: "img/monarchPoster.jpg",
+      tags: ["Typography", "Custom typeface", "Two-color design", "Poster design"],
+      summary: "A Jurassic Park poster built around a custom typeface designed with classmates, using only yellow and blue.",
+      points: ["Balanced a bold custom typeface with readability", "Kept a strict two-color visual identity"], link: "",
+      overview: [
+        "For this project I designed a poster for \"Jurassic Park\" using a limited two-color palette of yellow and blue.",
+        "The poster is built around a custom typeface that our class created together. My focus was balancing aesthetics and readability while keeping the integrity of the custom typeface and the poster's visual identity."
+      ],
+      role: "", process: "", outcome: "", gallery: []
+    },
+    {
+      title: "Confused in Motion Animation", type: ["media"],
+      file: "confusedMotion.gif", dates: "Oct 2026",
+      image: "img/confusedMotion-static.jpg",
+      gallery: ["img/confusedMotion.gif"],
+      tags: ["Animation", "After Effects"],
+      summary: "One sentence about what the animation is.",
+      points: ["Something you did", "Something else you did"], link: "",
+      overview: ["A few sentences about the project."],
+      role: "", process: "", outcome: ""
+    },
+    {
+      title: "RIT Research Building Coin", type: ["media"],
+      file: "researchBuildingCoin.png", dates: "Oct 2026",
+      image: "img/coinFront.png",
+      gallery: ["img/coinBack.png"],
+      tags: ["Animation", "After Effects"],
+      summary: "One sentence about what the animation is.",
+      points: ["Something you did", "Something else you did"], link: "",
+      overview: ["A few sentences about the project."],
+      role: "", process: "", outcome: ""
+    },
   ],
 
   facts: [
