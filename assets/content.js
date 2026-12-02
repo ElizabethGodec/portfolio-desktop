@@ -161,6 +161,7 @@ window.SITE = {
     { artist: "Stray Kids", note: "On repeat this week", genre: "K-pop" },
     { artist: "Bad Bunny", note: "One of my top artists", genre: "Latin" },
     { artist: "Billie Eilish", note: "My #5 artist", genre: "Alternative Pop" },
-    { artist: "Tate McRae", note: "Saw her before her rise to fame", genre: "Pop" }
+    { artist: "Tate McRae", note: "Saw her before her rise to fame", genre: "Pop" },
+    { artist: "Olivia Dean", note: "This one's for you Jo <3", genre: "R&B" }
   ]
 };
