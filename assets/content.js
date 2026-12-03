@@ -93,58 +93,123 @@ window.SITE = {
       role: "", process: "", outcome: "", gallery: []
     },
     {
-      title: "Megan Rapinoe Website", type: ["programming"], file: "rapinoeSite.html", dates: "Sept – Nov 2023", image: "img/rapinoe.svg",
-      tags: ["HTML5", "CSS3", "Responsive", "Accessibility"],
-      summary: "A responsive multi-page tribute site with HTML-rendered infographics and optimized media.",
-      points: ["Responsive layouts across devices", "Descriptive alt text and accessible infographics", "Contrast, alignment and type hierarchy throughout"], link: "",
+      title: "BookShelf", type: ["programming"], file: "bookShelf.html", dates: "October 2026", image: "img/bookShelf.jpeg",
+      tags: ["JavaScript", "Node.js", "REST API", "JSON", "HTML5", "CSS3"],
+      summary: "An interactive book discovery application powered by a custom server-side API, allowing users to browse, search, manage, and discover books.",
+      points: ["Developed a custom API with GET, HEAD, and POST request handling",
+        "Implemented book search, genre filtering, and random book recommendations",
+        "Created an interactive client interface and comprehensive API documentation"],
+      link: "https://igme430-project-1-c6720e1f0ba2.herokuapp.com/",
+      code: "https://github.com/ElizabethGodec/igme-430-project-1",
+      linkNote: "Hosted on Heroku — may take a few seconds to wake up.",
       overview: [
-        "I built a responsive, multi-page website about Megan Rapinoe using HTML5 and CSS3.",
-        "I designed and optimized the site's visuals and media, rendered infographics directly in HTML, and made the site accessible with descriptive alt text. Throughout, I applied core design principles like contrast, alignment and typography to create a cohesive experience across devices."
+        "For this project, I developed BookShelf, an interactive web application that allows users to explore a collection of books, search by title or author, filter by genre, and add or update book entries. My goal was to create a functional and approachable interface while strengthening my understanding of server-side programming.",
+
+        "Using Node.js and a JSON dataset, I built a custom API that handles multiple HTTP request methods, query parameters, data processing, and error responses. I also created a dedicated API documentation page to explain the available endpoints and their functionality.",
+
+        "To enhance the user experience, I implemented a random book recommendation feature that allows users to discover new books, with the option to narrow recommendations by genre. This feature adds an element of discovery beyond traditional search functionality.",
+
+        "Through this project, I strengthened my understanding of client-server communication, API development, and the integration of front-end interfaces with back-end functionality. I also gained experience with automated testing through GitHub Actions and cloud deployment using Heroku."
       ],
       role: "", process: "", outcome: "", gallery: []
     },
     {
-      title: "Journey of the Monarch Butterflies", type: ["media"], file: "monarchPoster.png", dates: "Mar – Apr 2023", image: "img/monarchPoster.jpg",
-      tags: ["Typography", "Custom typeface", "Two-color design", "Poster design"],
-      summary: "A Jurassic Park poster built around a custom typeface designed with classmates, using only yellow and blue.",
-      points: ["Balanced a bold custom typeface with readability", "Kept a strict two-color visual identity"], link: "",
+      title: "Journey of the Monarch Butterflies", type: ["media"], file: "monarchPoster.png", dates: "Nov – Dec 2024", image: "img/monarchPoster.jpg",
+      tags: ["Typography", "Visual storytelling", "Poster design", "Adobe Photoshop", "Adobe InDesign"],
+      summary: "An 11×17 poster illustrating the annual Monarch Butterfly Migration through expressive typography, vivid imagery, and visual storytelling.",
+      points: ["Integrated typography into imagery to mimic the movement of butterflies in flight",
+        "Used contrasting landmarks to visually communicate the migration's extraordinary journey",
+        "Balanced visual hierarchy, readability, and artistic expression"], link: "",
       overview: [
-        "For this project I designed a poster for \"Jurassic Park\" using a limited two-color palette of yellow and blue.",
-        "The poster is built around a custom typeface that our class created together. My focus was balancing aesthetics and readability while keeping the integrity of the custom typeface and the poster's visual identity."
+        "This project was inspired by my fascination with the annual Monarch Butterfly Migration, a fascination started and shared with my mom. I wanted to capture both the grandeur and delicate beauty of this extraordinary journey across North America.",
+
+        "After researching the migration, I chose to juxtapose two key landmarks: the CN Tower in Toronto and the oyamel fir trees in Mexico. These contrasting elements frame the journey and highlight the remarkable resilience of such small, fragile creatures.",
+
+        "I incorporated expressive typography into a serene blue sky, using informative text to mimic the movement and multitude of butterflies in flight. A singular Monarch butterfly takes center stage, surrounded by negative space to establish a clear focal point. The bold orange title reflects the warmth and vibrancy of the butterflies.",
+
+        "Through this project, I strengthened my understanding of visual hierarchy, thoughtful composition, and the use of typography as both an informative and artistic element. It reinforced my appreciation for the power of storytelling through design."
+      ],
+      role: "", process: "", outcome: "", gallery: []
+    },
+    {
+      title: "Title To Rate", type: ["programming"], file: "titleToRate.html", dates: "Nov - Dec 2026", image: "img/titleToRate.jpeg",
+      tags: ["JavaScript", "React", "Node.js", "Express", "MongoDB", "Full-stack development"],
+      summary: "A personalized book tracking application that allows readers to manage their reading lists, organize books, and create customizable rating systems tailored to their reading preferences.",
+      points: ["Implemented user authentication and persistent data storage with MongoDB",
+        "Developed personalized reading lists with reading statuses, genres, and tags",
+        "Created a customizable rating system with reusable rating categories"],
+      link: "https://igme430-project-2-175d48599faf.herokuapp.com/",
+      code: "https://github.com/ElizabethGodec/igme-430-project-2",
+      linkNote: "Hosted on Heroku — may take a few seconds to wake up.",
+      overview: [
+        "Title to Rate was inspired by my interest in reading and the limitations of traditional book rating systems. I wanted to create a personalized platform that allows readers to organize their books and evaluate them based on criteria that are meaningful to their individual reading preferences.",
+
+        "The application allows users to manage their personal book collections by organizing titles into reading statuses, including Want to Read, Currently Reading, Read, and Did Not Finish. Users can also categorize books by genre and assign descriptive tags to further personalize their collections.",
+
+        "A defining feature of the application is its customizable rating system. Rather than relying solely on a traditional overall rating, users can create and reuse their own rating categories, such as horror intensity or spice level, allowing them to evaluate different books based on the qualities they value most.",
+
+        "Using React, Node.js, Express, and MongoDB, I developed a full-stack application with user authentication, secure sessions, and persistent data storage. My focus was balancing technical functionality with an intuitive and visually cohesive user experience.",
+
+        "Building upon my previous BookShelf project, Title to Rate strengthened my understanding of full-stack development, database management, user authentication, and dynamic interfaces. It also gave me the opportunity to combine my personal interests with programming and user-centered design."
       ],
       role: "", process: "", outcome: "", gallery: []
     },
     {
       title: "Confused in Motion Animation", type: ["media"],
-      file: "confusedMotion.gif", dates: "Oct 2026",
+      file: "confusedMotion.gif", dates: "Oct - Nov 2026",
       image: "img/confusedMotion-static.jpg",
       gallery: ["img/confusedMotion.gif"],
-      tags: ["Animation", "After Effects"],
-      summary: "One sentence about what the animation is.",
-      points: ["Something you did", "Something else you did"], link: "",
-      overview: ["A few sentences about the project."],
+      tags: ["Typography", "Animation", "Motion design", "Adobe Photoshop", "Procreate"],
+      summary: "An expressive typographic animation that visually communicates the feeling of confusion through scattered lettering, abstract brushwork, and dynamic motion.",
+      points: ["Used scattered typography and staggered animation to convey a sense of confusion",
+        "Combined abstract brushstrokes and textures to reinforce emotional expression",
+        "Balanced randomness with intentional design through experimentation with composition and timing"], link: "",
+      overview: ["For this project, I set out to visually represent the word 'confused' through a combination of typography, abstract design, and animation. I chose this word because confusion is a universal experience, and I wanted to challenge myself to translate a complex emotion into a visual language.",
+
+        "The word itself became the centerpiece of the composition, with its letters scattered, rotated, and animated at varying intervals to embody the chaotic nature of confusion. Abstract brushstrokes and textures introduced additional layers of visual noise, reinforcing the emotional tone of the piece.",
+
+        "Using Adobe Photoshop and Procreate, I experimented with animation timelines, type placement, motion timing, colors, and textures. My biggest challenge was balancing randomness with intentionality, ensuring that the scattered elements felt organic while maintaining a purposeful composition.",
+
+        "Through this project, I developed a deeper appreciation for typography as an expressive design element beyond legibility. I strengthened my understanding of visual rhythm, motion timing, and emotional storytelling while discovering how subtle changes in movement and positioning can dramatically influence the mood of a design."],
       role: "", process: "", outcome: ""
+    },
+    {
+      title: "Gif Finder", type: ["programming"], file: "gif-Finder.html", dates: "April 2025", image: "img/gif-finder.jpeg",
+      tags: ["JavaScript", "HTML5", "CSS3", "REST API", "Responsive design", "Web Storage API"],
+      summary: "An interactive GIF discovery application powered by the GIPHY API, featuring a redesigned interface, trending content, personalized favorites, and convenient sharing functionality.",
+      points: ["Integrated the GIPHY API to dynamically retrieve and display search results and trending GIFs",
+        "Implemented persistent favorites, search history retention, clipboard functionality, and pagination",
+        "Designed a responsive interface using CSS Grid and Flexbox with dynamic loading indicators"],
+      link: "https://elizabethgodec.github.io/gif-finder/",
+      code: "https://github.com/ElizabethGodec/gif-finder",
+      overview: [
+        "For this project, I transformed an introductory GIF Finder application into a more feature-rich and visually cohesive web experience called GIF Explorer. My goal was to create an intuitive platform where users could search, discover, save, and share GIFs while strengthening my understanding of web service integration and JavaScript programming.",
+
+        "Using the GIPHY API, I implemented dynamic search results, trending GIFs, adjustable result limits, and pagination. I also introduced a personalized favorites collection, a one-click link-copying feature, and browser local storage to retain users' favorite GIFs and most recent search term between visits.",
+
+        "I completely redesigned the original interface using a blue and teal color palette, a dedicated navigation bar, interactive GIF cards, and a responsive grid layout. I incorporated loading animations, status messages, and visual feedback to keep users informed as they interacted with the application.",
+
+        "Through this project, I strengthened my understanding of asynchronous programming, API integration, DOM manipulation, event handling, and persistent browser storage. I also gained experience balancing technical functionality with visual design, creating an application that is both functional and engaging."
+      ],
+      role: "", process: "", outcome: "", gallery: []
     },
     {
       title: "RIT Research Building Coin", type: ["media"],
-      file: "researchBuildingCoin.png", dates: "Oct 2026",
+      file: "researchBuildingCoin.png", dates: "Oct 2025",
       image: "img/coinFront.png",
       gallery: ["img/coinBack.png"],
-      tags: ["Animation", "After Effects"],
-      summary: "One sentence about what the animation is.",
-      points: ["Something you did", "Something else you did"], link: "",
-      overview: ["A few sentences about the project."],
-      role: "", process: "", outcome: ""
-    },
-    {
-      title: "test", type: ["media"],
-      file: "researchBuildingCoin.png", dates: "Oct 2026",
-      image: "img/coinFront.png",
-      gallery: ["img/coinBack.png"],
-      tags: ["Animation", "After Effects"],
-      summary: "One sentence about what the animation is.",
-      points: ["Something you did", "Something else you did"], link: "",
-      overview: ["A few sentences about the project."],
+      tags: ["Graphic design", "Branding", "Commemorative design", "Event marketing", "Print design", "Canva"],
+      summary: "A custom commemorative coin designed for the ribbon-cutting ceremony celebrating the opening of RIT's Research Building, created as a keepsake for event attendees.",
+      points: ["Designed a double-sided commemorative coin for a university milestone event",
+        "Translated established design requirements into a cohesive visual composition",
+        "Created a meaningful keepsake while maintaining RIT's institutional identity"], link: "",
+      overview: ["During my co-op with RIT's Government and Community Relations Department, I worked as an Event Support and Marketing Assistant, contributing to a variety of event-related marketing and design initiatives. One of my most notable design projects was creating a commemorative coin for the opening of RIT's new Research Building.",
+
+        "To celebrate the building's opening, the Government and Community Relations Department collaborated with the Research Department to organize a ribbon-cutting ceremony. The team wanted to provide attendees with a meaningful keepsake that commemorated this significant university milestone.",
+
+        "Working with the design elements and requirements provided by the team, I developed a double-sided coin that brought these elements together into a cohesive composition. My focus was balancing the required visual elements with thoughtful placement and visual hierarchy within the constraints of a circular design.",
+
+        "This project gave me valuable experience designing for a professional client, working within established requirements, and creating artwork intended for a physical product. It also reinforced my understanding of how graphic design can contribute to event experiences, institutional branding, and community engagement."],
       role: "", process: "", outcome: ""
     },
   ],
