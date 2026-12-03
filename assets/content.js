@@ -44,7 +44,7 @@ window.SITE = {
   experience: [
     {
       role: "Office Assistant", org: "Government & Community Relations, RIT", place: "Rochester, NY", dates: "January 2026 – Present",
-      points: ["Created media and promotions for AI workshops", "Helped with outreach to past and potential mentors and presenters", "Brainstormed and planned new events such as workshops and hackathons"]
+      points: ["Create media for differnet functions", "Help with preparation for upcoming events", "Assist with general office tasks"]
     },
     {
       role: "Summer Intern", org: "The Upskilling Labs", place: "Washington, D.C.", dates: "June 2026 – August 2026",
